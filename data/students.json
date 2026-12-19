@@ -1,0 +1,1410 @@
+[
+  {
+    "rollNumber": "1",
+    "hallTicket": "1",
+    "studentName": "Safa fatima",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 34
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 29
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 47
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 28
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 25
+        },
+        "biological": {
+          "exam": null
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 52
+      }
+    }
+  },
+  {
+    "rollNumber": "2",
+    "hallTicket": "2",
+    "studentName": "Fareed",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 37
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 27
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 56
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 47
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 28
+        },
+        "biological": {
+          "exam": 26
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "rollNumber": "3",
+    "hallTicket": "3",
+    "studentName": "Mohammed fazal",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 37
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 49
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 51
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 42
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 34
+        },
+        "biological": {
+          "exam": 34
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 64
+      }
+    }
+  },
+  {
+    "rollNumber": "4",
+    "hallTicket": "4",
+    "studentName": "Abdul Wasay Rabiyaa",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 24
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 21
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 48
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 32
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 17
+        },
+        "biological": {
+          "exam": 18
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 33
+      }
+    }
+  },
+  {
+    "rollNumber": "5",
+    "hallTicket": "5",
+    "studentName": "Sheema Tasneem",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 62
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 64
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 65
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 43
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 37
+        },
+        "biological": {
+          "exam": 37
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 73
+      }
+    }
+  },
+  {
+    "rollNumber": "6",
+    "hallTicket": "6",
+    "studentName": "Mohammed amair",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 72
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 40
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 49
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": null
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": null
+        },
+        "biological": {
+          "exam": null
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": null
+      }
+    }
+  },
+  {
+    "rollNumber": "7",
+    "hallTicket": "7",
+    "studentName": "Syed Saad Pasha",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 32
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 31
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 50
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 62
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": null
+        },
+        "biological": {
+          "exam": 23
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 54
+      }
+    }
+  },
+  {
+    "rollNumber": "8",
+    "hallTicket": "8",
+    "studentName": "Mohammed Ayan",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 45
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 48
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 46
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 38
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 38
+        },
+        "biological": {
+          "exam": 24
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 57
+      }
+    }
+  },
+  {
+    "rollNumber": "9",
+    "hallTicket": "9",
+    "studentName": "K Mohammed Mansoor Aalam",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": null
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 20
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": null
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 37
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 23
+        },
+        "biological": {
+          "exam": 26
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 66
+      }
+    }
+  },
+  {
+    "rollNumber": "10",
+    "hallTicket": "10",
+    "studentName": "Nikhath parveen",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 47
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 35
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 36
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 60
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 30
+        },
+        "biological": {
+          "exam": 14
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 42
+      }
+    }
+  },
+  {
+    "rollNumber": "11",
+    "hallTicket": "11",
+    "studentName": "kalyani Mohammed Abdul Muqeet",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 76
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 47
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 55
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 45
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 39
+        },
+        "biological": {
+          "exam": 31
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 66
+      }
+    }
+  },
+  {
+    "rollNumber": "12",
+    "hallTicket": "12",
+    "studentName": "Ayesha Siddique",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 43
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 29
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 38
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 58
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 32
+        },
+        "biological": {
+          "exam": 17
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 52
+      }
+    }
+  },
+  {
+    "rollNumber": "13",
+    "hallTicket": "13",
+    "studentName": "Mohammed Shoaib",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 38
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 37
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 44
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 32
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 30
+        },
+        "biological": {
+          "exam": 10
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 34
+      }
+    }
+  },
+  {
+    "rollNumber": "14",
+    "hallTicket": "14",
+    "studentName": "Syed Omer",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 51
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 19
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 57
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 31
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 34
+        },
+        "biological": {
+          "exam": 20
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 58
+      }
+    }
+  },
+  {
+    "rollNumber": "15",
+    "hallTicket": "15",
+    "studentName": "Summaiya Begum",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 62
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 26
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 49
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 40
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 33
+        },
+        "biological": {
+          "exam": null
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": null
+      }
+    }
+  },
+  {
+    "rollNumber": "16",
+    "hallTicket": "16",
+    "studentName": "zainab Begum",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 77
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 29
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 44
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": null
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": null
+        },
+        "biological": {
+          "exam": 34
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 50
+      }
+    }
+  },
+  {
+    "rollNumber": "17",
+    "hallTicket": "17",
+    "studentName": "Madiha Begum",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 41
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 48
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 68
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 55
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 38
+        },
+        "biological": {
+          "exam": 38
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "rollNumber": "18",
+    "hallTicket": "18",
+    "studentName": "Fareeda Begum",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 44
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 22
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 51
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 30
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 26
+        },
+        "biological": {
+          "exam": 18
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 64
+      }
+    }
+  },
+  {
+    "rollNumber": "19",
+    "hallTicket": "19",
+    "studentName": "Sameera Naaz",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 50
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 51
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 66
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 49
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 38
+        },
+        "biological": {
+          "exam": 40
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 70
+      }
+    }
+  },
+  {
+    "rollNumber": "20",
+    "hallTicket": "20",
+    "studentName": "Aafiya tahseen",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 79
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 40
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 54
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 59
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 39
+        },
+        "biological": {
+          "exam": 38
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 69
+      }
+    }
+  },
+  {
+    "rollNumber": "21",
+    "hallTicket": "21",
+    "studentName": "Abubakar Bin saleem",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 39
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 25
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 34
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 62
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 17
+        },
+        "biological": {
+          "exam": 16
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 28
+      }
+    }
+  },
+  {
+    "rollNumber": "22",
+    "hallTicket": "22",
+    "studentName": "Amena khanam",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 74
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 78
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 71
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 55
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 32
+        },
+        "biological": {
+          "exam": 39
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 78
+      }
+    }
+  },
+  {
+    "rollNumber": "23",
+    "hallTicket": "23",
+    "studentName": "Farhana begum",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 43
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 70
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 68
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 48
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 38
+        },
+        "biological": {
+          "exam": 35
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 75
+      }
+    }
+  },
+  {
+    "rollNumber": "24",
+    "hallTicket": "24",
+    "studentName": "Iqra Sadaf",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": null
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 65
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 62
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 48
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 35
+        },
+        "biological": {
+          "exam": 32
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 69
+      }
+    }
+  },
+  {
+    "rollNumber": "25",
+    "hallTicket": "25",
+    "studentName": "Sumiya Taranum",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 34
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 43
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 60
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 39
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 37
+        },
+        "biological": {
+          "exam": 36
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 64
+      }
+    }
+  },
+  {
+    "rollNumber": "26",
+    "hallTicket": "26",
+    "studentName": "Afreen sultana",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 69
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 58
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 65
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 58
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 39
+        },
+        "biological": {
+          "exam": 37
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 78
+      }
+    }
+  },
+  {
+    "rollNumber": "27",
+    "hallTicket": "27",
+    "studentName": "Umme Ayman",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 29
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 21
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 46
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 29
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 12
+        },
+        "biological": {
+          "exam": 12
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 28
+      }
+    }
+  },
+  {
+    "rollNumber": "28",
+    "hallTicket": "28",
+    "studentName": "Mohd Numan",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 52
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 43
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 52
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 50
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 35
+        },
+        "biological": {
+          "exam": 34
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 59
+      }
+    }
+  },
+  {
+    "rollNumber": "29",
+    "hallTicket": "29",
+    "studentName": "Fariha begum",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 78
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 40
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 61
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 33
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 35
+        },
+        "biological": {
+          "exam": 21
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 60
+      }
+    }
+  },
+  {
+    "rollNumber": "30",
+    "hallTicket": "30",
+    "studentName": "Mohammed Munawaruddin",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 78
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 25
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 51
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 41
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 39
+        },
+        "biological": {
+          "exam": 21
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 48
+      }
+    }
+  },
+  {
+    "rollNumber": "31",
+    "hallTicket": "31",
+    "studentName": "Shaik abdul haseeb",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 72
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 31
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 29
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 24
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 33
+        },
+        "biological": {
+          "exam": 18
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 46
+      }
+    }
+  },
+  {
+    "rollNumber": "32",
+    "hallTicket": "32",
+    "studentName": "Zunera anjum",
+    "schoolName": "Madrasa Madinatul Uloom High School",
+    "subjects": {
+      "languages": [
+        {
+          "name": "1st Language",
+          "fa": null,
+          "exam": 70
+        },
+        {
+          "name": "2nd Language",
+          "fa": null,
+          "exam": 52
+        },
+        {
+          "name": "English",
+          "fa": null,
+          "exam": 45
+        }
+      ],
+      "mathematics": {
+        "name": "Mathematics",
+        "fa": null,
+        "exam": 59
+      },
+      "science": {
+        "fa": null,
+        "physical": {
+          "exam": 31
+        },
+        "biological": {
+          "exam": 21
+        }
+      },
+      "social": {
+        "name": "Social Studies",
+        "fa": null,
+        "exam": 58
+      }
+    }
+  }
+]
